@@ -1,0 +1,14 @@
+target/
+build/
+logs/
+.project
+.settings/
+.classpath
+.idea/
+.gradle/
+*.iml
+.DS_Store
+!gradle/wrapper/*
+.vscode/
+log/
+local.log
